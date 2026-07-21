@@ -14,7 +14,7 @@ Timer, Stopwatch & Pomodoro — all-in-one time manager for DankMaterialShell.
 - **Desktop notifications** — `notify-send` at timeout
 - **Auto DND** — optionally enables Do Not Disturb while the timer is running
 - **Cross-monitor sync** — timer state is shared across all bar instances via `PluginGlobalVar`
-- **IPC** — control via `dms ipc call dmsTimeManager <command>`
+- **IPC** — control via `dms ipc call timeManager <command>`
 - **Settings** — fully configurable via DMS Settings UI (default times, pomodoro durations, sounds, notifications)
 
 ## Installation
@@ -68,22 +68,22 @@ The pomodoro mode follows a work → short break → long break cycle:
 
 ```bash
 # Get status
-dms ipc call dmsTimeManager status
-dms ipc call dmsTimeManager getStatus
+dms ipc call timeManager status
+dms ipc call timeManager getStatus
 
 # Control
-dms ipc call dmsTimeManager toggle
-dms ipc call dmsTimeManager pause
-dms ipc call dmsTimeManager resume
-dms ipc call dmsTimeManager reset
+dms ipc call timeManager toggle
+dms ipc call timeManager pause
+dms ipc call timeManager resume
+dms ipc call timeManager reset
 
 # Switch mode
-dms ipc call dmsTimeManager mode timer
-dms ipc call dmsTimeManager mode stopwatch
-dms ipc call dmsTimeManager mode pomodoro
+dms ipc call timeManager mode timer
+dms ipc call timeManager mode stopwatch
+dms ipc call timeManager mode pomodoro
 
 # Start timer with custom minutes
-dms ipc call dmsTimeManager startTimer 15
+dms ipc call timeManager startTimer 15
 ```
 
 ## Settings

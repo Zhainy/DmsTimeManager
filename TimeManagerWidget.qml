@@ -831,7 +831,7 @@ PluginComponent {
             return "started_" + m + "m";
         }
 
-        target: "dmsTimeManager"
+        target: "timeManager"
         enabled: true
     }
 }

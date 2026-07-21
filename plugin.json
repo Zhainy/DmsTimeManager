@@ -1,7 +1,7 @@
 {
-  "id": "dmsTimeManager",
-  "name": "DmsTimeManager",
-  "description": "Timer, Stopwatch & Pomodoro — all-in-one time manager for DankBar",
+  "id": "timeManager",
+  "name": "Time Manager",
+  "description": "Timer, Stopwatch & Pomodoro \u2014 all-in-one time manager for DankBar",
   "version": "1.0.0",
   "author": "Zhainy",
   "icon": "timer",

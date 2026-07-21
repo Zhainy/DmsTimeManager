@@ -6,7 +6,7 @@ import qs.Widgets
 PluginSettings {
     id: root
 
-    pluginId: "dmsTimeManager"
+    pluginId: "timeManager"
 
     StyledText {
         width: parent.width
