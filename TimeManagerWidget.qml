@@ -6,6 +6,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -340,7 +341,7 @@ PluginComponent {
                 id: pillInner
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     id: modeIcon
                     name: root.modeIcons[root.currentMode] || "timer"
                     size: Theme.iconSizeSmall
@@ -422,7 +423,7 @@ PluginComponent {
                 spacing: Theme.spacingXS
                 anchors.centerIn: parent
 
-                DankIcon {
+                DIcon {
                     id: modeIconV
                     name: root.modeIcons[root.currentMode] || "timer"
                     size: Theme.iconSizeSmall
@@ -541,7 +542,7 @@ PluginComponent {
                                 anchors.centerIn: parent
                                 spacing: Theme.spacingXS
 
-                                DankIcon {
+                                DIcon {
                                     name: root.modeIcons[modelData.key] || "timer"
                                     size: 16
                                     color: root.currentMode === modelData.key
@@ -596,7 +597,7 @@ PluginComponent {
                     spacing: Theme.spacingS
                     anchors.horizontalCenter: parent.horizontalCenter
 
-                    DankButton {
+                    DButton {
                         text: root.isRunning ? "Pause"
                             : (root.isIdle ? "Start" : "Resume")
                         iconName: root.isRunning ? "pause" : "play_arrow"
@@ -605,7 +606,7 @@ PluginComponent {
                         onClicked: root.startPause()
                     }
 
-                    DankButton {
+                    DButton {
                         text: "Reset"
                         iconName: "stop"
                         backgroundColor: Theme.surfaceContainerHigh
@@ -678,7 +679,7 @@ PluginComponent {
 
                     Repeater {
                         model: [5, 10, 15, 20, 25, 30]
-                        delegate: DankButton {
+                        delegate: DButton {
                             required property int modelData
 
                             text: modelData + "m"
@@ -695,7 +696,7 @@ PluginComponent {
                     spacing: Theme.spacingS
                     visible: root.currentMode === "timer" && root.isIdle
 
-                    DankTextField {
+                    DTextField {
                         id: customInput
                         placeholderText: "Minutes..."
                         width: parent.width - setBtn.width - parent.spacing
@@ -703,7 +704,7 @@ PluginComponent {
                         onAccepted: setBtn.clicked()
                     }
 
-                    DankButton {
+                    DButton {
                         id: setBtn
                         text: "Set"
                         iconName: "play_arrow"
@@ -726,7 +727,7 @@ PluginComponent {
                         && root.pomodoroPhase !== "work"
                         && !root.isIdle
 
-                    DankButton {
+                    DButton {
                         text: "Skip to Next Phase"
                         iconName: "skip_next"
                         backgroundColor: Theme.tertiaryContainer
